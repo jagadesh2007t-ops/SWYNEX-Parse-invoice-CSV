@@ -1,0 +1,2 @@
+2026-12-12 19:32:02,275 - WARNING - Row 2 skipped | Error: Quantity must be > 0, got -5 | Data: {'invoice_id': 'INV-999', 'date': '01-01-2026', 'customer_code': 'CUST01', 'quantity': '-5', 'unit_price': '100.00', 'tax_rate': '18'}
+2026-12-12 19:32:02,276 - INFO - Completed 'bad-test.csv': Total rows=1, Valid=0, Malformed=1

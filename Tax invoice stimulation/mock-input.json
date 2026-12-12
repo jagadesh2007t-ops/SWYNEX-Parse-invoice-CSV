@@ -1,0 +1,1282 @@
+[
+  {
+    "invoice_id": "INVOICE-0001",
+    "date": "2026-01-01",
+    "customer_code": "Customer Code 1",
+    "quantity": 7,
+    "unit_price": 115,
+    "tax_rate": 15
+  },
+  {
+    "invoice_id": "INVOICE-0002",
+    "date": "2026-01-02",
+    "customer_code": "Customer Code 2",
+    "quantity": 4,
+    "unit_price": 61,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0003",
+    "date": "2026-01-03",
+    "customer_code": "Customer Code 3",
+    "quantity": 2,
+    "unit_price": 231,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0004",
+    "date": "2026-01-04",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 424,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0005",
+    "date": "2026-01-05",
+    "customer_code": "Customer Code 5",
+    "quantity": 1,
+    "unit_price": 124,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0006",
+    "date": "2026-01-06",
+    "customer_code": "Customer Code 1",
+    "quantity": 4,
+    "unit_price": 127,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0007",
+    "date": "2026-01-07",
+    "customer_code": "Customer Code 2",
+    "quantity": 11,
+    "unit_price": 186,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0008",
+    "date": "2026-01-08",
+    "customer_code": "Customer Code 3",
+    "quantity": 11,
+    "unit_price": 311,
+    "tax_rate": 2
+  },
+  {
+    "invoice_id": "INVOICE-0009",
+    "date": "2026-01-09",
+    "customer_code": "Customer Code 4",
+    "quantity": 1,
+    "unit_price": 271,
+    "tax_rate": 4
+  },
+  {
+    "invoice_id": "INVOICE-0010",
+    "date": "2026-01-10",
+    "customer_code": "Customer Code 5",
+    "quantity": 1,
+    "unit_price": 172,
+    "tax_rate": 7
+  },
+  {
+    "invoice_id": "INVOICE-0011",
+    "date": "2026-01-11",
+    "customer_code": "Customer Code 1",
+    "quantity": 12,
+    "unit_price": 132,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0012",
+    "date": "2026-01-12",
+    "customer_code": "Customer Code 2",
+    "quantity": 5,
+    "unit_price": 114,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0013",
+    "date": "2026-01-13",
+    "customer_code": "Customer Code 3",
+    "quantity": 9,
+    "unit_price": 283,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0014",
+    "date": "2026-01-14",
+    "customer_code": "Customer Code 4",
+    "quantity": 6,
+    "unit_price": 466,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0015",
+    "date": "2026-01-15",
+    "customer_code": "Customer Code 5",
+    "quantity": 6,
+    "unit_price": 62,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0016",
+    "date": "2026-01-16",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 47,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0017",
+    "date": "2026-01-17",
+    "customer_code": "Customer Code 2",
+    "quantity": 1,
+    "unit_price": 130,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0018",
+    "date": "2026-01-18",
+    "customer_code": "Customer Code 3",
+    "quantity": 3,
+    "unit_price": 427,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0019",
+    "date": "2026-01-19",
+    "customer_code": "Customer Code 4",
+    "quantity": 6,
+    "unit_price": 126,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0020",
+    "date": "2026-01-20",
+    "customer_code": "Customer Code 5",
+    "quantity": 2,
+    "unit_price": 313,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0021",
+    "date": "2026-01-21",
+    "customer_code": "Customer Code 1",
+    "quantity": 7,
+    "unit_price": 260,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0022",
+    "date": "2026-01-22",
+    "customer_code": "Customer Code 2",
+    "quantity": 10,
+    "unit_price": 351,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0023",
+    "date": "2026-01-23",
+    "customer_code": "Customer Code 3",
+    "quantity": 8,
+    "unit_price": 462,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0024",
+    "date": "2026-01-24",
+    "customer_code": "Customer Code 4",
+    "quantity": 2,
+    "unit_price": 342,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0025",
+    "date": "2026-01-25",
+    "customer_code": "Customer Code 5",
+    "quantity": 12,
+    "unit_price": 384,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0026",
+    "date": "2026-01-26",
+    "customer_code": "Customer Code 1",
+    "quantity": 12,
+    "unit_price": 369,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0027",
+    "date": "2026-01-27",
+    "customer_code": "Customer Code 2",
+    "quantity": 9,
+    "unit_price": 300,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0028",
+    "date": "2026-01-28",
+    "customer_code": "Customer Code 3",
+    "quantity": 9,
+    "unit_price": 285,
+    "tax_rate": 7
+  },
+  {
+    "invoice_id": "INVOICE-0029",
+    "date": "2026-01-29",
+    "customer_code": "Customer Code 4",
+    "quantity": 9,
+    "unit_price": 276,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0030",
+    "date": "2026-01-30",
+    "customer_code": "Customer Code 5",
+    "quantity": 7,
+    "unit_price": 368,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0031",
+    "date": "2026-01-31",
+    "customer_code": "Customer Code 1",
+    "quantity": 3,
+    "unit_price": 387,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0032",
+    "date": "2026-02-01",
+    "customer_code": "Customer Code 2",
+    "quantity": 5,
+    "unit_price": 317,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0033",
+    "date": "2026-02-02",
+    "customer_code": "Customer Code 3",
+    "quantity": 12,
+    "unit_price": 308,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0034",
+    "date": "2026-02-03",
+    "customer_code": "Customer Code 4",
+    "quantity": 3,
+    "unit_price": 202,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0035",
+    "date": "2026-02-04",
+    "customer_code": "Customer Code 5",
+    "quantity": 12,
+    "unit_price": 262,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0036",
+    "date": "2026-02-05",
+    "customer_code": "Customer Code 1",
+    "quantity": 4,
+    "unit_price": 272,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0037",
+    "date": "2026-02-06",
+    "customer_code": "Customer Code 2",
+    "quantity": 1,
+    "unit_price": 419,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0038",
+    "date": "2026-02-07",
+    "customer_code": "Customer Code 3",
+    "quantity": 10,
+    "unit_price": 253,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0039",
+    "date": "2026-02-08",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 435,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0040",
+    "date": "2026-02-09",
+    "customer_code": "Customer Code 5",
+    "quantity": 6,
+    "unit_price": 358,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0041",
+    "date": "2026-02-10",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 122,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0042",
+    "date": "2026-02-11",
+    "customer_code": "Customer Code 2",
+    "quantity": 9,
+    "unit_price": 260,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0043",
+    "date": "2026-02-12",
+    "customer_code": "Customer Code 3",
+    "quantity": 5,
+    "unit_price": 91,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0044",
+    "date": "2026-02-13",
+    "customer_code": "Customer Code 4",
+    "quantity": 3,
+    "unit_price": 438,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0045",
+    "date": "2026-02-14",
+    "customer_code": "Customer Code 5",
+    "quantity": 11,
+    "unit_price": 349,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0046",
+    "date": "2026-02-15",
+    "customer_code": "Customer Code 1",
+    "quantity": 3,
+    "unit_price": 375,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0047",
+    "date": "2026-02-16",
+    "customer_code": "Customer Code 2",
+    "quantity": 8,
+    "unit_price": 307,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0048",
+    "date": "2026-02-17",
+    "customer_code": "Customer Code 3",
+    "quantity": 7,
+    "unit_price": 475,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0049",
+    "date": "2026-02-18",
+    "customer_code": "Customer Code 4",
+    "quantity": 10,
+    "unit_price": 356,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0050",
+    "date": "2026-02-19",
+    "customer_code": "Customer Code 5",
+    "quantity": 6,
+    "unit_price": 107,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0051",
+    "date": "2026-02-20",
+    "customer_code": "Customer Code 1",
+    "quantity": 2,
+    "unit_price": 410,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0052",
+    "date": "2026-02-21",
+    "customer_code": "Customer Code 2",
+    "quantity": 10,
+    "unit_price": 197,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0053",
+    "date": "2026-02-22",
+    "customer_code": "Customer Code 3",
+    "quantity": 12,
+    "unit_price": 240,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0054",
+    "date": "2026-02-23",
+    "customer_code": "Customer Code 4",
+    "quantity": 8,
+    "unit_price": 466,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0055",
+    "date": "2026-02-24",
+    "customer_code": "Customer Code 5",
+    "quantity": 2,
+    "unit_price": 43,
+    "tax_rate": 4
+  },
+  {
+    "invoice_id": "INVOICE-0056",
+    "date": "2026-02-25",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 212,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0057",
+    "date": "2026-02-26",
+    "customer_code": "Customer Code 2",
+    "quantity": 4,
+    "unit_price": 326,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0058",
+    "date": "2026-02-27",
+    "customer_code": "Customer Code 3",
+    "quantity": 6,
+    "unit_price": 202,
+    "tax_rate": 2
+  },
+  {
+    "invoice_id": "INVOICE-0059",
+    "date": "2026-02-28",
+    "customer_code": "Customer Code 4",
+    "quantity": 2,
+    "unit_price": 473,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0060",
+    "date": "2026-03-01",
+    "customer_code": "Customer Code 5",
+    "quantity": 4,
+    "unit_price": 180,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0061",
+    "date": "2026-03-02",
+    "customer_code": "Customer Code 1",
+    "quantity": 6,
+    "unit_price": 370,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0062",
+    "date": "2026-03-03",
+    "customer_code": "Customer Code 2",
+    "quantity": 7,
+    "unit_price": 488,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0063",
+    "date": "2026-03-04",
+    "customer_code": "Customer Code 3",
+    "quantity": 8,
+    "unit_price": 261,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0064",
+    "date": "2026-03-05",
+    "customer_code": "Customer Code 4",
+    "quantity": 12,
+    "unit_price": 296,
+    "tax_rate": 2
+  },
+  {
+    "invoice_id": "INVOICE-0065",
+    "date": "2026-03-06",
+    "customer_code": "Customer Code 5",
+    "quantity": 5,
+    "unit_price": 73,
+    "tax_rate": 15
+  },
+  {
+    "invoice_id": "INVOICE-0066",
+    "date": "2026-03-07",
+    "customer_code": "Customer Code 1",
+    "quantity": 12,
+    "unit_price": 216,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0067",
+    "date": "2026-03-08",
+    "customer_code": "Customer Code 2",
+    "quantity": 5,
+    "unit_price": 216,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0068",
+    "date": "2026-03-09",
+    "customer_code": "Customer Code 3",
+    "quantity": 3,
+    "unit_price": 105,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0069",
+    "date": "2026-03-10",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 239,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0070",
+    "date": "2026-03-11",
+    "customer_code": "Customer Code 5",
+    "quantity": 2,
+    "unit_price": 79,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0071",
+    "date": "2026-03-12",
+    "customer_code": "Customer Code 1",
+    "quantity": 3,
+    "unit_price": 160,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0072",
+    "date": "2026-03-13",
+    "customer_code": "Customer Code 2",
+    "quantity": 9,
+    "unit_price": 73,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0073",
+    "date": "2026-03-14",
+    "customer_code": "Customer Code 3",
+    "quantity": 8,
+    "unit_price": 94,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0074",
+    "date": "2026-03-15",
+    "customer_code": "Customer Code 4",
+    "quantity": 2,
+    "unit_price": 404,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0075",
+    "date": "2026-03-16",
+    "customer_code": "Customer Code 5",
+    "quantity": 10,
+    "unit_price": 430,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0076",
+    "date": "2026-03-17",
+    "customer_code": "Customer Code 1",
+    "quantity": 3,
+    "unit_price": 468,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0077",
+    "date": "2026-03-18",
+    "customer_code": "Customer Code 2",
+    "quantity": 6,
+    "unit_price": 385,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0078",
+    "date": "2026-03-19",
+    "customer_code": "Customer Code 3",
+    "quantity": 2,
+    "unit_price": 168,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0079",
+    "date": "2026-03-20",
+    "customer_code": "Customer Code 4",
+    "quantity": 1,
+    "unit_price": 346,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0080",
+    "date": "2026-03-21",
+    "customer_code": "Customer Code 5",
+    "quantity": 8,
+    "unit_price": 283,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0081",
+    "date": "2026-03-22",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 281,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0082",
+    "date": "2026-03-23",
+    "customer_code": "Customer Code 2",
+    "quantity": 11,
+    "unit_price": 410,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0083",
+    "date": "2026-03-24",
+    "customer_code": "Customer Code 3",
+    "quantity": 4,
+    "unit_price": 500,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0084",
+    "date": "2026-03-25",
+    "customer_code": "Customer Code 4",
+    "quantity": 6,
+    "unit_price": 234,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0085",
+    "date": "2026-03-26",
+    "customer_code": "Customer Code 5",
+    "quantity": 2,
+    "unit_price": 70,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0086",
+    "date": "2026-03-27",
+    "customer_code": "Customer Code 1",
+    "quantity": 10,
+    "unit_price": 117,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0087",
+    "date": "2026-03-28",
+    "customer_code": "Customer Code 2",
+    "quantity": 12,
+    "unit_price": 271,
+    "tax_rate": 7
+  },
+  {
+    "invoice_id": "INVOICE-0088",
+    "date": "2026-03-29",
+    "customer_code": "Customer Code 3",
+    "quantity": 9,
+    "unit_price": 189,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0089",
+    "date": "2026-03-30",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 453,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0090",
+    "date": "2026-03-31",
+    "customer_code": "Customer Code 5",
+    "quantity": 9,
+    "unit_price": 157,
+    "tax_rate": 2
+  },
+  {
+    "invoice_id": "INVOICE-0091",
+    "date": "2026-04-01",
+    "customer_code": "Customer Code 1",
+    "quantity": 10,
+    "unit_price": 399,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0092",
+    "date": "2026-04-02",
+    "customer_code": "Customer Code 2",
+    "quantity": 8,
+    "unit_price": 420,
+    "tax_rate": 2
+  },
+  {
+    "invoice_id": "INVOICE-0093",
+    "date": "2026-04-03",
+    "customer_code": "Customer Code 3",
+    "quantity": 7,
+    "unit_price": 375,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0094",
+    "date": "2026-04-04",
+    "customer_code": "Customer Code 4",
+    "quantity": 1,
+    "unit_price": 225,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0095",
+    "date": "2026-04-05",
+    "customer_code": "Customer Code 5",
+    "quantity": 11,
+    "unit_price": 493,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0096",
+    "date": "2026-04-06",
+    "customer_code": "Customer Code 1",
+    "quantity": 2,
+    "unit_price": 403,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0097",
+    "date": "2026-04-07",
+    "customer_code": "Customer Code 2",
+    "quantity": 10,
+    "unit_price": 496,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0098",
+    "date": "2026-04-08",
+    "customer_code": "Customer Code 3",
+    "quantity": 5,
+    "unit_price": 149,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0099",
+    "date": "2026-04-09",
+    "customer_code": "Customer Code 4",
+    "quantity": 1,
+    "unit_price": 98,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0100",
+    "date": "2026-04-10",
+    "customer_code": "Customer Code 5",
+    "quantity": 11,
+    "unit_price": 367,
+    "tax_rate": 5
+  },
+  {
+    "invoice_id": "INVOICE-0101",
+    "date": "2026-04-11",
+    "customer_code": "Customer Code 1",
+    "quantity": 10,
+    "unit_price": 493,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0102",
+    "date": "2026-04-12",
+    "customer_code": "Customer Code 2",
+    "quantity": 3,
+    "unit_price": 130,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0103",
+    "date": "2026-04-13",
+    "customer_code": "Customer Code 3",
+    "quantity": 10,
+    "unit_price": 70,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0104",
+    "date": "2026-04-14",
+    "customer_code": "Customer Code 4",
+    "quantity": 6,
+    "unit_price": 77,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0105",
+    "date": "2026-04-15",
+    "customer_code": "Customer Code 5",
+    "quantity": 3,
+    "unit_price": 41,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0106",
+    "date": "2026-04-16",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 370,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0107",
+    "date": "2026-04-17",
+    "customer_code": "Customer Code 2",
+    "quantity": 7,
+    "unit_price": 446,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0108",
+    "date": "2026-04-18",
+    "customer_code": "Customer Code 3",
+    "quantity": 2,
+    "unit_price": 133,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0109",
+    "date": "2026-04-19",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 198,
+    "tax_rate": 5
+  },
+  {
+    "invoice_id": "INVOICE-0110",
+    "date": "2026-04-20",
+    "customer_code": "Customer Code 5",
+    "quantity": 10,
+    "unit_price": 139,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0111",
+    "date": "2026-04-21",
+    "customer_code": "Customer Code 1",
+    "quantity": 8,
+    "unit_price": 323,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0112",
+    "date": "2026-04-22",
+    "customer_code": "Customer Code 2",
+    "quantity": 4,
+    "unit_price": 213,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0113",
+    "date": "2026-04-23",
+    "customer_code": "Customer Code 3",
+    "quantity": 1,
+    "unit_price": 81,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0114",
+    "date": "2026-04-24",
+    "customer_code": "Customer Code 4",
+    "quantity": 6,
+    "unit_price": 244,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0115",
+    "date": "2026-04-25",
+    "customer_code": "Customer Code 5",
+    "quantity": 4,
+    "unit_price": 226,
+    "tax_rate": 15
+  },
+  {
+    "invoice_id": "INVOICE-0116",
+    "date": "2026-04-26",
+    "customer_code": "Customer Code 1",
+    "quantity": 11,
+    "unit_price": 334,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0117",
+    "date": "2026-04-27",
+    "customer_code": "Customer Code 2",
+    "quantity": 4,
+    "unit_price": 158,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0118",
+    "date": "2026-04-28",
+    "customer_code": "Customer Code 3",
+    "quantity": 10,
+    "unit_price": 261,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0119",
+    "date": "2026-04-29",
+    "customer_code": "Customer Code 4",
+    "quantity": 6,
+    "unit_price": 125,
+    "tax_rate": 15
+  },
+  {
+    "invoice_id": "INVOICE-0120",
+    "date": "2026-04-30",
+    "customer_code": "Customer Code 5",
+    "quantity": 4,
+    "unit_price": 452,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0121",
+    "date": "2026-05-01",
+    "customer_code": "Customer Code 1",
+    "quantity": 5,
+    "unit_price": 147,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0122",
+    "date": "2026-05-02",
+    "customer_code": "Customer Code 2",
+    "quantity": 12,
+    "unit_price": 61,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0123",
+    "date": "2026-05-03",
+    "customer_code": "Customer Code 3",
+    "quantity": 3,
+    "unit_price": 487,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0124",
+    "date": "2026-05-04",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 146,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0125",
+    "date": "2026-05-05",
+    "customer_code": "Customer Code 5",
+    "quantity": 2,
+    "unit_price": 498,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0126",
+    "date": "2026-05-06",
+    "customer_code": "Customer Code 1",
+    "quantity": 10,
+    "unit_price": 226,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0127",
+    "date": "2026-05-07",
+    "customer_code": "Customer Code 2",
+    "quantity": 1,
+    "unit_price": 111,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0128",
+    "date": "2026-05-08",
+    "customer_code": "Customer Code 3",
+    "quantity": 5,
+    "unit_price": 483,
+    "tax_rate": 2
+  },
+  {
+    "invoice_id": "INVOICE-0129",
+    "date": "2026-05-09",
+    "customer_code": "Customer Code 4",
+    "quantity": 9,
+    "unit_price": 257,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0130",
+    "date": "2026-05-10",
+    "customer_code": "Customer Code 5",
+    "quantity": 12,
+    "unit_price": 144,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0131",
+    "date": "2026-05-11",
+    "customer_code": "Customer Code 1",
+    "quantity": 4,
+    "unit_price": 147,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0132",
+    "date": "2026-05-12",
+    "customer_code": "Customer Code 2",
+    "quantity": 8,
+    "unit_price": 238,
+    "tax_rate": 0
+  },
+  {
+    "invoice_id": "INVOICE-0133",
+    "date": "2026-05-13",
+    "customer_code": "Customer Code 3",
+    "quantity": 11,
+    "unit_price": 158,
+    "tax_rate": 7
+  },
+  {
+    "invoice_id": "INVOICE-0134",
+    "date": "2026-05-14",
+    "customer_code": "Customer Code 4",
+    "quantity": 9,
+    "unit_price": 435,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0135",
+    "date": "2026-05-15",
+    "customer_code": "Customer Code 5",
+    "quantity": 4,
+    "unit_price": 343,
+    "tax_rate": 7
+  },
+  {
+    "invoice_id": "INVOICE-0136",
+    "date": "2026-05-16",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 311,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0137",
+    "date": "2026-05-17",
+    "customer_code": "Customer Code 2",
+    "quantity": 6,
+    "unit_price": 196,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0138",
+    "date": "2026-05-18",
+    "customer_code": "Customer Code 3",
+    "quantity": 5,
+    "unit_price": 233,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0139",
+    "date": "2026-05-19",
+    "customer_code": "Customer Code 4",
+    "quantity": 4,
+    "unit_price": 229,
+    "tax_rate": 16
+  },
+  {
+    "invoice_id": "INVOICE-0140",
+    "date": "2026-05-20",
+    "customer_code": "Customer Code 5",
+    "quantity": 3,
+    "unit_price": 212,
+    "tax_rate": 1
+  },
+  {
+    "invoice_id": "INVOICE-0141",
+    "date": "2026-05-21",
+    "customer_code": "Customer Code 1",
+    "quantity": 12,
+    "unit_price": 188,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0142",
+    "date": "2026-05-22",
+    "customer_code": "Customer Code 2",
+    "quantity": 3,
+    "unit_price": 260,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0143",
+    "date": "2026-05-23",
+    "customer_code": "Customer Code 3",
+    "quantity": 3,
+    "unit_price": 370,
+    "tax_rate": 7
+  },
+  {
+    "invoice_id": "INVOICE-0144",
+    "date": "2026-05-24",
+    "customer_code": "Customer Code 4",
+    "quantity": 11,
+    "unit_price": 93,
+    "tax_rate": 6
+  },
+  {
+    "invoice_id": "INVOICE-0145",
+    "date": "2026-05-25",
+    "customer_code": "Customer Code 5",
+    "quantity": 7,
+    "unit_price": 317,
+    "tax_rate": 15
+  },
+  {
+    "invoice_id": "INVOICE-0146",
+    "date": "2026-05-26",
+    "customer_code": "Customer Code 1",
+    "quantity": 4,
+    "unit_price": 351,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0147",
+    "date": "2026-05-27",
+    "customer_code": "Customer Code 2",
+    "quantity": 4,
+    "unit_price": 271,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0148",
+    "date": "2026-05-28",
+    "customer_code": "Customer Code 3",
+    "quantity": 10,
+    "unit_price": 325,
+    "tax_rate": 8
+  },
+  {
+    "invoice_id": "INVOICE-0149",
+    "date": "2026-05-29",
+    "customer_code": "Customer Code 4",
+    "quantity": 5,
+    "unit_price": 115,
+    "tax_rate": 12
+  },
+  {
+    "invoice_id": "INVOICE-0150",
+    "date": "2026-05-30",
+    "customer_code": "Customer Code 5",
+    "quantity": 10,
+    "unit_price": 150,
+    "tax_rate": 9
+  },
+  {
+    "invoice_id": "INVOICE-0151",
+    "date": "2026-01-01",
+    "customer_code": "Customer Code 1",
+    "quantity": 1,
+    "unit_price": 52,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0152",
+    "date": "2026-01-02",
+    "customer_code": "Customer Code 2",
+    "quantity": 8,
+    "unit_price": 213,
+    "tax_rate": 13
+  },
+  {
+    "invoice_id": "INVOICE-0153",
+    "date": "2026-01-03",
+    "customer_code": "Customer Code 3",
+    "quantity": 6,
+    "unit_price": 56,
+    "tax_rate": 10
+  },
+  {
+    "invoice_id": "INVOICE-0154",
+    "date": "2026-01-04",
+    "customer_code": "Customer Code 4",
+    "quantity": 2,
+    "unit_price": 471,
+    "tax_rate": 11
+  },
+  {
+    "invoice_id": "INVOICE-0155",
+    "date": "2026-01-05",
+    "customer_code": "Customer Code 5",
+    "quantity": 3,
+    "unit_price": 71,
+    "tax_rate": 17
+  },
+  {
+    "invoice_id": "INVOICE-0156",
+    "date": "2026-01-06",
+    "customer_code": "Customer Code 1",
+    "quantity": 7,
+    "unit_price": 297,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0157",
+    "date": "2026-01-07",
+    "customer_code": "Customer Code 2",
+    "quantity": 10,
+    "unit_price": 410,
+    "tax_rate": 14
+  },
+  {
+    "invoice_id": "INVOICE-0158",
+    "date": "2026-01-08",
+    "customer_code": "Customer Code 3",
+    "quantity": 10,
+    "unit_price": 300,
+    "tax_rate": 18
+  },
+  {
+    "invoice_id": "INVOICE-0159",
+    "date": "2026-01-09",
+    "customer_code": "Customer Code 4",
+    "quantity": 1,
+    "unit_price": 458,
+    "tax_rate": 3
+  },
+  {
+    "invoice_id": "INVOICE-0160",
+    "date": "2026-01-10",
+    "customer_code": "Customer Code 5",
+    "quantity": 7,
+    "unit_price": 103,
+    "tax_rate": 6
+  }
+]
